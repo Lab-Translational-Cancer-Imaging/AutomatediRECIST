@@ -1,0 +1,9 @@
+# Real patient data — local testing only, never part of the public release.
+data/
+
+# Large model weights — hosted on Zenodo instead (see README); drop your own copy in locally.
+trained_network/model.pth
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

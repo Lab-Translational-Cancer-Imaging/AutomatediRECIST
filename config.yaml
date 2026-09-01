@@ -1,0 +1,10 @@
+dataset:
+  image_size: [256, 128, 128]
+  image_crop_size: [842, 406, 406]
+  voxel_spacing: [0.699999988079071, 0.78125, 0.78125]
+  resize_mode: trilinear
+scoring:
+  volume_boundary_min: -65
+  volume_boundary_max: 73
+  recist_boundary_min: -30
+  recist_boundary_max: 20

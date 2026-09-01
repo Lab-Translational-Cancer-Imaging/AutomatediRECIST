@@ -1,0 +1,26 @@
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+matplotlib
+torch
+torchvision
+torchsummary
+torch-geometric
+monai
+SimpleITK
+itk
+nibabel
+pynrrd
+cc3d
+pygmtools
+pyyaml
+tqdm
+memory_profiler
+pytorch-warmup
+wandb
+ortools
+
+# Not on PyPI — clone/install separately and make importable (see README):
+# https://github.com/Thinklab-SJTU/ThinkMatch
